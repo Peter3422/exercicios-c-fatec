@@ -7,7 +7,7 @@ Código simples, de início de curso, mantido como foi escrito na época (extra�
 
 - `01-classificacao-idade.c` — lê uma idade e classifica (criança, adulto, idoso), repetindo a leitura quando o valor é inválido. Pratica `if/else`, `goto` e `do/while`.
 - `02-numeros-positivos.c` — lê dois números e diz se os dois são positivos. Pratica o operador lógico `&&`.
-- `03-media-maior-salario.c` — lê a quantidade de funcionários e os salários, calcula a média salarial e encontra o maior salário. Pratica `for`, `scanf`, acumulador e comparação. Enviado no Teams em 28/08/2026.
+- `03-media-maior-salario.c` — lê a quantidade de funcionários e os salários, calcula a média salarial e encontra o maior salário. Pratica `for`, `scanf`, acumulador e comparação. Código literal da mensagem enviada no Teams ao Eduardo Stoco em 28/08/2026, com a única correção do typo "salarual" para "salarial".
 
 ## Destaque
 

@@ -1,31 +1,19 @@
 #include <stdio.h>
-
 int main() {
-    int funcionarios;
-    int i;
-    float salario;
-    float soma = 0;
-    float maior = 0;
-    float media;
-
-    printf("Digite a quantidade de funcionarios: ");
-    scanf("%i", &funcionarios);
-
-    for (i = 1; i <= funcionarios; i++) {
-        printf("Digite o salario do funcionario %i: ", i);
+    int n, i;
+    float salario, soma = 0, media, maior = 0;
+    printf("Digite o numero de funcionarios: ");
+    scanf("%d", &n);
+    for(i = 1; i <= n; i++) {
+        printf("Digite o salario do funcionario %d: ", i);
         scanf("%f", &salario);
-
         soma = soma + salario;
-
-        if (salario > maior) {
+        if(salario > maior) {
             maior = salario;
         }
     }
-
-    media = soma / funcionarios;
-
-    printf("Media salarial: %.2f\n", media);
-    printf("Maior salario: %.2f\n", maior);
-
+    media = soma / n;
+    printf("A media salarial e: %.2f\n", media);
+    printf("O maior salario e: %.2f\n", maior);
     return 0;
 }
